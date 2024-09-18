@@ -13,6 +13,11 @@ Initially, we've gathered 5748 papers from Scopus which included "hate speech". 
 - [ ] Which are the most important aspects of a bibliometric analysis?
     - [ ] Learn how to use Biblioshiny in the "tutorials" tab of [bibliometrix](https://www.bibliometrix.org/home/index.php/layout/biblioshiny#)
 
+## Useful resources
+- [Bibliometrix](https://www.bibliometrix.org/) is a package for the R statistical programming language for quantitative research in scientometrics and bibliometrics.
+- [Zotero](https://www.zotero.org/) is a free tool to help you collect, organize, annotate, cite, and share research.
+- [Connected Papers](https://www.connectedpapers.com/) is a unique, visual tool to help researchers and applied scientists find and explore papers relevant to their field of work.
+
 ---
 [ˆ1]: Aria, M. & Cuccurullo, C. (2017) bibliometrix: An R-tool for comprehensive science mapping analysis, Journal of Informetrics, 11(4), pp 959-975, Elsevier
 
