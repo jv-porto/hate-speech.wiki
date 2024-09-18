@@ -1,11 +1,12 @@
 Bibliometric analysis was done using Bibliometrix[ˆ1] and Biblioshiny.
 1. [Download R and R Studio](https://www.bibliometrix.org/home/index.php/download#)
 2. In R Studio:
-'''
+
+```
 > install.packages(bibliometrix)
 > library(bibliometrix)
 > biblioshiny
-'''
+```
 
 Initially, we've gathered 5748 papers from Scopus which included "hate speech". Annual scientific production has seen a spike in recent years, with 1212 publications in 2023.
 
